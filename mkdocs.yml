@@ -46,7 +46,7 @@ nav:
 
   - MicroSims:
       - List of MicroSims: sims/index.md
-      - Five Levels (iframe test): sims/five-levels-iframe-test.md
+      - Five Levels of Intelligent Textbooks: sims/five-levels/index.md
 
   - License: license.md
   - Contact: contact.md

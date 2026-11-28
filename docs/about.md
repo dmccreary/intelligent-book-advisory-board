@@ -31,7 +31,7 @@ No technical background is needed. Every guide explains its terms as it goes.
   guide. It walks through the five-level model one level at a time, lists the
   questions to ask at each level, and ends with steps for writing your own
   policy and a checklist for evaluating an author or vendor.
-- **[Five Levels of Intelligent Textbooks](sims/five-levels-iframe-test.md)** —
+- **[Five Levels of Intelligent Textbooks](sims/five-levels/index.md)** —
   an interactive diagram of the five levels, from static textbooks to
   autonomous AI textbooks. Hover over a step to see what each level adds.
 
