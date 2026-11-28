@@ -1,7 +1,6 @@
 ---
 title: 'Responsible Use of Intelligent Textbooks'
 description: 'A plain-language guide to the questions schools and colleges should ask before adopting intelligent textbooks, organized around the five-level model: accuracy, copyright, open educational resources, student data and AI.'
-image: img/cover.png
 ---
 
 # Responsible Use of Intelligent Textbooks

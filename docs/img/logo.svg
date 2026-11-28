@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Intelligent Textbook logo: an open book with a small concept graph rising from its spine</title>
+
+  <!-- Badge: white disc with an indigo ring, readable on the indigo header and as a favicon -->
+  <circle cx="64" cy="64" r="60" fill="#ffffff" stroke="#3f51b5" stroke-width="4"/>
+
+  <!-- Concept graph (the "intelligent" part): edges -->
+  <g stroke="#7986cb" stroke-width="4" stroke-linecap="round" fill="none">
+    <line x1="64" y1="76" x2="64" y2="58"/>
+    <line x1="64" y1="58" x2="64" y2="26"/>
+    <line x1="64" y1="58" x2="38" y2="42"/>
+    <line x1="64" y1="58" x2="90" y2="42"/>
+    <line x1="38" y1="42" x2="64" y2="26"/>
+    <line x1="90" y1="42" x2="64" y2="26"/>
+  </g>
+
+  <!-- Concept graph: nodes -->
+  <g fill="#ff9800" stroke="#ffffff" stroke-width="3">
+    <circle cx="64" cy="26" r="8"/>
+    <circle cx="38" cy="42" r="8"/>
+    <circle cx="90" cy="42" r="8"/>
+    <circle cx="64" cy="58" r="9.5"/>
+  </g>
+
+  <!-- Open book (the "textbook" part) -->
+  <g fill="#3f51b5" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">
+    <path d="M24 80 C36 71 52 71 64 78 L64 100 C52 93 36 93 24 100 Z"/>
+    <path d="M104 80 C92 71 76 71 64 78 L64 100 C76 93 92 93 104 100 Z"/>
+  </g>
+
+  <!-- Text lines on the pages -->
+  <g stroke="#c5cae9" stroke-width="2.5" stroke-linecap="round" fill="none">
+    <path d="M32 83 C40 78 49 78 57 82"/>
+    <path d="M32 90 C40 85 49 85 57 89"/>
+    <path d="M96 83 C88 78 79 78 71 82"/>
+    <path d="M96 90 C88 85 79 85 71 89"/>
+  </g>
+</svg>
