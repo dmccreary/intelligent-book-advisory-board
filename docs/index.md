@@ -24,7 +24,6 @@ supporting reference content.
 ## Front Matter
 
 - **About** — audience, prerequisites, and how to read the book
-- **Course Description** — the seed document used to generate the learning graph
 
 ## Learning Graph
 

@@ -7,7 +7,6 @@ one or more foundational concepts that have no prerequisites.
 Once the `learning-graph-generator` skill runs, this section will be populated
 with:
 
-- **Course Description Assessment** — quality review of `course-description.md`
 - **Concept Enumeration** — the ~200 concepts the book will cover
 - **Concept Taxonomy** — concepts grouped into 8–12 categories
 - **Graph Quality Analysis** — DAG structure, foundational and terminal nodes

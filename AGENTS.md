@@ -41,11 +41,11 @@ Where things live:
 mkdocs.yml                  site config and nav (the single source of nav truth)
 CONTENT-GENERATION-GUIDE.md content rules — read before generating
 plugins/social_override.py  og:/twitter: meta-tag hook
-docs/chapters/              chapter content, one directory per chapter
+docs/*.md                   standalone guide pages (e.g. responsible-use.md)
 docs/learning-graph/        concept list, taxonomy, dependency graph, metrics
 docs/sims/                  MicroSims, one directory per sim
 docs/css/extra.css          custom CSS (status indicators, iframe styles)
-docs/img/                   cover image, license badge, mascot poses
+docs/img/                   logo.svg (header logo + favicon), license badge
 ```
 
 ## Build and serve rules
@@ -103,29 +103,26 @@ complex, it needs a MicroSim — do not settle for a wall of text.
 ## Quality assurance
 
 Do not assume your first draft is correctly formatted. After generating a
-chapter or a sim, verify it rather than declaring success:
+page or a sim, verify it rather than declaring success:
 
 1. Run `mkdocs build --strict` and confirm it exits clean.
 2. Check that every file you created is reachable from `nav:`.
 3. Run any validation scripts the book provides under `scripts/`.
 4. Report honestly. If a check fails or you skipped a step, say so plainly.
 
-## Content pipeline
+## Content model
 
-This book is built by the intelligent-textbook skill chain, roughly in order:
+This site is **not a course**. It is a set of standalone advisory guides for
+educational organizations (for example, `docs/responsible-use.md`), so it has
+no course description and no chapter sequence. The author removed
+`docs/course-description.md` and `docs/chapters/` on purpose.
 
-```
-course-description-analyzer   validate docs/course-description.md
-learning-graph-generator      enumerate concepts + dependency DAG
-book-chapter-generator        design the chapter structure
-chapter-content-generator     write the chapters
-microsim-generator            build the interactive sims
-glossary-generator            ISO 11179 glossary
-faq-generator                 FAQ
-quiz-generator                per-chapter quizzes
-reference-generator           per-chapter references
-book-installer                site features (mascot, graph viewer, analytics)
-```
-
-`docs/course-description.md` is the seed for everything downstream. If it is
-still the scaffold template, fill it in before running the generators.
+- **Do not recreate** `docs/course-description.md` or `docs/chapters/`, and do
+  not run `course-description-analyzer`, `book-chapter-generator`, or
+  `chapter-content-generator` unless the author asks for it.
+- Add new content as a standalone page under `docs/`, and add it to `nav:`.
+- Skills that still fit, when the author asks: `microsim-generator` for
+  interactive sims, `glossary-generator`, `faq-generator`, and `book-installer`
+  for site features (analytics, graph viewer). Skills that assume a
+  course or chapters, such as `learning-graph-generator`, `quiz-generator`
+  and `reference-generator`, need the author's direction on scope first.
