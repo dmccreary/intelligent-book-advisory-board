@@ -33,6 +33,7 @@ copyright: 'Copyright &copy; 2026 Dan McCreary. Licensed under <a href="license/
 # optimized for wide landscape screens.
 nav:
   - Home: index.md
+  - Responsible Use of Intelligent Textbooks: responsible-use.md
   - About: about.md
   - Course Description: course-description.md
 
@@ -105,6 +106,7 @@ markdown_extensions:
   - md_in_html
   - admonition
   - attr_list
+  - def_list
   - footnotes
   - tables
   - toc:
