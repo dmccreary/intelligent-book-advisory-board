@@ -40,7 +40,12 @@ Where things live:
 ```
 mkdocs.yml                  site config and nav (the single source of nav truth)
 CONTENT-GENERATION-GUIDE.md content rules — read before generating
-plugins/social_override.py  og:/twitter: meta-tag hook
+overrides/main.html         og:/twitter: meta-tag theme override (works on
+                             both MkDocs and Zensical; replaced the old
+                             plugins/social_override.py hook, which only
+                             worked on MkDocs)
+hooks/mkdocs_serve_warning.py  MkDocs-only guard: warns on `mkdocs serve`
+                             (Zensical never loads it)
 docs/*.md                   standalone guide pages (e.g. responsible-use.md)
 docs/learning-graph/        concept list, taxonomy, dependency graph, metrics
 docs/sims/                  MicroSims, one directory per sim
@@ -62,6 +67,18 @@ docs/img/                   logo.svg (header logo + favicon), license badge
   `mkdocs.yml`. This book uses side navigation optimized for wide landscape
   screens; top tabs waste vertical space. If you find that line, remove it and
   tell the author.
+- This project also builds with **Zensical** (`zensical build`, `zensical
+  serve`), the Rust-based successor to MkDocs from the Material team. It
+  reads the same `mkdocs.yml`. **Use the `zensical` conda env for Zensical
+  commands, not the shared `mkdocs` env** — run `zensical build`/`serve` and
+  `mkdocs build --strict` both from
+  `/usr/local/Caskroom/miniforge/base/envs/zensical`. `mkdocs build --strict`
+  remains the authoritative check (catches nav/link breaks Zensical doesn't
+  flag yet); `zensical build` is the faster one to iterate with.
+  **Never start or kill `zensical serve`** either, for the same reason as
+  `mkdocs serve` above.
+- This project deploys via GitHub Actions (`.github/workflows/docs.yml`), not
+  `mkdocs gh-deploy`.
 
 ## MicroSim rules
 
